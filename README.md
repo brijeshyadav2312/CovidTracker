@@ -1,70 +1,44 @@
-# Getting Started with Create React App
+# CovidTracker
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React dashboard that presents COVID-19 statistics by country and city, alongside dedicated news and informational pages.
 
-## Available Scripts
+**Live Demo:** [covidtrackerweb.netlify.app](https://covidtrackerweb.netlify.app/)
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- **Global & Country Data:** Browse COVID-19 statistics powered by Axios API calls.
+- **City-Level Details:** Dedicated view for drilling into city-specific numbers (`detailsByCity.js`).
+- **News & About Pages:** Multi-page navigation with React Router DOM.
+- **Material UI Components:** Styled with `@mui/material`, `@mui/icons-material`, and `styled-components`.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Tech Stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **Framework:** React (Create React App)
+- **Routing:** React Router DOM
+- **UI & Styling:** Material UI, `@emotion/react`, `styled-components`, `@fontsource/roboto`
+- **HTTP Client:** Axios
 
-### `npm test`
+## Getting Started
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+git clone https://github.com/brijeshyadav2312/CovidTracker.git
+cd CovidTracker
+npm install
+npm start
+```
 
-### `npm run build`
+### Build for Production
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+npm run build
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Project Structure
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```text
+src/
+├── pages/             # Navbar, Home, countryData, News, About, Footer
+├── covidDetails.js    # Country/summary data view
+├── detailsByCity.js   # City breakdown view
+└── resources.js       # Shared constants and resources
+```
